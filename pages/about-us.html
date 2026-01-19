@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mi-ecommerce.com</title>
+    <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body>
+    <header class="header__container">
+        <div class="container d-flex justify-between align-center">
+            <div class="d-flex">
+                <button aria-label="Abrir menú" class="btn btn__primary-solid header__button-burger-menu" onclick="handleMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <h1><a href="../index.html">Mi ecommerce</a></h1>
+            </div>
+            <div class="header__content">
+                <nav class="header__navigation">
+                    <ul>
+                        <li><a class="header__navigation-link" href="./about-us.html">Sobre Nosotros</a></li>
+                        <li><a class="header__navigation-link" href="./upload.html">Alta</a></li>
+                        <li><a class="header__navigation-link" href="./contact.html">Contactanos</a></li>
+                    </ul>
+                </nav>
+                <form class="header__searcher-form">
+                    <label for="search" hidden>Buscar</label>
+                    <input id="search" name="search" placeholder="Buscar..." class="header__searcher-input">
+                    <button class="btn btn__secondary-solid">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </header>
+    <aside id="menu" class="header__menu">
+        <div class="header__content">
+                <form class="header__searcher-form">
+                    <label for="search" hidden>Buscar</label>
+                    <input id="search" name="search" placeholder="Buscar..." class="header__searcher-input">
+                    <button class="btn btn__secondary-solid">Buscar</button>
+                </form>
+                <nav class="header__navigation">
+                    <ul>
+                        <li><a class="header__navigation-link" href="./about-us.html">Sobre Nosotros</a></li>
+                        <li><a class="header__navigation-link" href="./upload.html">Alta</a></li>
+                        <li><a class="header__navigation-link" href="./contact.html">Contactanos</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </aside>
+    <main class="layout__container">
+        <div class="container container__page-content">
+            <h2>Sobre nosotros</h2>
+            <div class="grid">
+                
+            </div>
+        </div>
+    </main>
+    <footer class="footer__container">
+        <span class="footer__copy">mi-eccomerce.com - Copyrigth 2026</span>
+    </footer>
+    <script src="/js/index.js"></script>
+    <script src="https://kit.fontawesome.com/70fd3fb018.js" crossorigin="anonymous"></script>
+</body>
+</html>

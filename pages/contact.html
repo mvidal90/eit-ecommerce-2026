@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mi-ecommerce.com</title>
+    <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body>
+    <header class="header__container">
+        <div class="container d-flex justify-between align-center">
+            <div class="d-flex">
+                <button aria-label="Abrir menú" class="btn btn__primary-solid header__button-burger-menu" onclick="handleMenu()">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <h1><a href="../index.html">Mi ecommerce</a></h1>
+            </div>
+            <div class="header__content">
+                <nav class="header__navigation">
+                    <ul>
+                        <li><a class="header__navigation-link" href="./about-us.html">Sobre Nosotros</a></li>
+                        <li><a class="header__navigation-link" href="./upload.html">Alta</a></li>
+                        <li><a class="header__navigation-link" href="./contact.html">Contactanos</a></li>
+                    </ul>
+                </nav>
+                <form class="header__searcher-form">
+                    <label for="search" hidden>Buscar</label>
+                    <input id="search" name="search" placeholder="Buscar..." class="header__searcher-input">
+                    <button class="btn btn__secondary-solid">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </header>
+    <aside id="menu" class="header__menu">
+        <div class="header__content">
+                <form class="header__searcher-form">
+                    <label for="search" hidden>Buscar</label>
+                    <input id="search" name="search" placeholder="Buscar..." class="header__searcher-input">
+                    <button class="btn btn__secondary-solid">Buscar</button>
+                </form>
+                <nav class="header__navigation">
+                    <ul>
+                        <li><a class="header__navigation-link" href="./about-us.html">Sobre Nosotros</a></li>
+                        <li><a class="header__navigation-link" href="./upload.html">Alta</a></li>
+                        <li><a class="header__navigation-link" href="./contact.html">Contactanos</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </aside>
+    <main class="layout__container">
+        <div class="container container__page-content">
+            <h2>Contactanos</h2>
+            <div class="grid">
+                <div class="col-xs-12 col-sm-12 col-md-6 col-lg-4 col-xl-4">
+                    <form class="form__container" onsubmit="handleSubmit(event)">
+                        <div class="form__input-group">
+                            <label for="fullName">Nombre completo</label>
+                            <input id="fullName" name="fullName" type="text" class="form__input">
+                            <span id="fullName-error-text" class="form__input-helper"></span>
+                        </div>
+                        <div class="form__input-group">
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" class="form__input">
+                            <span id="email-error-text" class="form__input-helper"></span>
+                        </div>
+                        <div class="form__input-group">
+                            <label for="subject">Asunto</label>
+                            <input id="subject" name="subject" type="text" class="form__input">
+                            <span id="subject-error-text" class="form__input-helper"></span>
+                        </div>
+                        <div class="form__input-group">
+                            <label for="body">Mensaje</label>
+                            <textarea id="body" name="body" class="form__input"></textarea>
+                            <span id="body-error-text" class="form__input-helper"></span>
+                        </div>
+                        <button type="submit" class="btn btn__secondary-solid"><i class="fa-regular fa-paper-plane mr-3"></i>Enviar mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer__container">
+        <span class="footer__copy">mi-eccomerce.com - Copyrigth 2026</span>
+    </footer>
+    <script src="/js/index.js"></script>
+    <script src="/js/contact.js"></script>
+    <script src="https://kit.fontawesome.com/70fd3fb018.js" crossorigin="anonymous"></script>
+</body>
+</html>
